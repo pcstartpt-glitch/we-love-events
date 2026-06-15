@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WE love events | Organizador de Casamentos & Eventos Premium</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="WE love events - Centro premium de planeamento e organização de casamentos e eventos de luxo. Organizamos o casamento dos seus sonhos com atenção a cada detalhe.">
+    <meta name="robots" content="index, follow">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body id="body">
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="lds-heart">
+            <div></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Circle -->
+    <div class="progress-wrap" id="scroll-progress">
+        <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+        </svg>
+    </div>
+
+    <!-- Navigation Header -->
+    <nav class="navbar" id="main-nav">
+        <div class="container">
+            <a href="#body" class="logo">
+                <img src="assets/images/logo_we_circle.png" class="logo-icon" alt="WE Logo">
+                <span class="logo-text">WE love events</span>
+            </a>
+
+            <div class="navbar-actions">
+                <a href="#contact" class="quote-btn">Pedir Orçamento</a>
+                <button class="menu-toggle-btn" id="menu-open-btn" aria-label="Abrir menu de navegação">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-banner" id="hero">
+        <video class="video-bg" autoplay loop muted playsinline poster="assets/images/poster.jpg">
+            <source src="assets/videos/video.mp4" type="video/mp4">
+            O seu navegador não suporta a tag de vídeo.
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-inner">
+            <div class="hero-row">
+                <div class="hero-left">
+                    <h1 class="hero-main-title">
+                        <span class="title-top">Criador de</span>
+                        <span class="title-bottom">Sonhos</span>
+                    </h1>
+                </div>
+
+                <div class="hero-col hero-col--logo">
+                    <div class="hero-logo-wrap">
+                        <video
+                            class="hero-logo-video"
+                            autoplay
+                            muted
+                            playsinline
+                            loop
+                            preload="auto"
+                        >
+                            <source src="assets/videos/logo_animado.webm" type="video/webm">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-signature">
+            <p class="hero-subtitle">
+                <span class="hero-subtitle-word" style="--i: 0">CASAMENTOS ·</span>
+                <span class="hero-subtitle-word" style="--i: 1">EVENTOS ·</span>
+                <span class="hero-subtitle-word" style="--i: 2">ANIMAÇÃO ·</span>
+                <span class="hero-subtitle-word" style="--i: 3">DJ ·</span>
+                <span class="hero-subtitle-word hero-subtitle-highlight" style="--i: 4">EXPERIÊNCIAS INESQUECÍVEIS</span>
+            </p>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section id="about" class="section-bg-light">
+        <div class="container">
+            <div class="about-section">
+                <div class="about-content">
+                    <span class="section-subtitle">Sobre nós</span>
+                    <h2 class="section-title">Organização de <span>Casamentos & Eventos</span>.</h2>
+                    <p>O seu dia especial merece uma organização perfeita. No nosso centro de casamentos e eventos, cuidamos de cada detalhe com dedicação e elegância para criar momentos inesquecíveis.</p>
+                    <p>Cuidamos do planeamento completo, design personalizado e coordenação de cada etapa, garantindo que tudo corre exatamente como sempre sonhou.</p>
+                    
+                    <ul class="list-checklist">
+                        <li>25 Anos de Experiência no Mercado</li>
+                        <li>Mais de 250 Casamentos Organizados com Sucesso</li>
+                    </ul>
+                    
+                    <a href="#services" class="button-1">Ler Mais</a>
+                </div>
+                
+                <div class="about-image-wrapper">
+                    <img src="assets/images/about7.jpg" alt="Organização de Casamento e Mesa">
+                    <div class="floating-quote-box">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <p>Seja qual for o seu sonho, nós ajudamos a planeá-lo até ao mais pequeno detalhe.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-bg-accent">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">A Experiência</span>
+                <h2 class="section-title">Explore os <span>Nossos Serviços</span></h2>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Wedding Planner -->
+                <div class="service-card">
+                    <div class="img-box">
+                        <img src="assets/images/service1.jpg" alt="Casamentos">
+                    </div>
+                    <div class="content-box">
+                        <h4><a href="#pricing">Casamento de Sonho</a></h4>
+                        <p>Planeamento completo, decoração premium e coordenação para que o seu grande dia seja perfeito.</p>
+                        <a href="#pricing" class="link-btn">Ver Mais</a>
+                    </div>
+                </div>
+                
+                <!-- Birthday Planner -->
+                <div class="service-card">
+                    <div class="img-box">
+                        <img src="assets/images/service2.jpg" alt="Aniversários">
+                    </div>
+                    <div class="content-box">
+                        <h4><a href="#pricing">Festas de Aniversário</a></h4>
+                        <p>Transformamos a sua festa numa verdadeira celebração com decorações temáticas e muita diversão.</p>
+                        <a href="#pricing" class="link-btn">Ver Mais</a>
+                    </div>
+                </div>
+                
+                <!-- Destination Wedding -->
+                <div class="service-card">
+                    <div class="img-box">
+                        <img src="assets/images/service3.jpg" alt="Destination Wedding">
+                    </div>
+                    <div class="content-box">
+                        <h4><a href="#pricing">Casamentos de Destino</a></h4>
+                        <p>Ajudamos a planear o seu casamento nos locais mais bonitos e românticos do país ou estrangeiro.</p>
+                        <a href="#pricing" class="link-btn">Ver Mais</a>
+                    </div>
+                </div>
+                
+                <!-- Corporate Events -->
+                <div class="service-card">
+                    <div class="img-box">
+                        <img src="assets/images/service4.jpg" alt="Eventos Corporativos">
+                    </div>
+                    <div class="content-box">
+                        <h4><a href="#pricing">Eventos de Empresa</a></h4>
+                        <p>Galas, aniversários de empresas, jantares e conferências organizadas com total profissionalismo.</p>
+                        <a href="#pricing" class="link-btn">Ver Mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section-bg-light">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">O Que Fazemos</span>
+                <h2 class="section-title">O Nosso <span>Portfólio</span></h2>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item">
+                    <img src="assets/images/portfolio1.jpg" alt="Heather & Henry">
+                    <div class="portfolio-overlay">
+                        <div class="desc-box">
+                            <p>Parque Level, Oxfordshire</p>
+                            <h3>Heather <span>&</span> Henry</h3>
+                        </div>
+                        <a href="#gallery" class="arrow-btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item">
+                    <img src="assets/images/portfolio2.jpg" alt="Cynthia & Carl">
+                    <div class="portfolio-overlay">
+                        <div class="desc-box">
+                            <p>Estufa Verde, Manhattan</p>
+                            <h3>Cynthia <span>&</span> Carl</h3>
+                        </div>
+                        <a href="#gallery" class="arrow-btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-item">
+                    <img src="assets/images/portfolio3.jpg" alt="Lauren & Wayne">
+                    <div class="portfolio-overlay">
+                        <div class="desc-box">
+                            <p>Lakewood, EUA</p>
+                            <h3>Lauren <span>&</span> Wayne</h3>
+                        </div>
+                        <a href="#gallery" class="arrow-btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="portfolio-item">
+                    <img src="assets/images/portfolio4.jpg" alt="Emily & Michael">
+                    <div class="portfolio-overlay">
+                        <div class="desc-box">
+                            <p>Parque Gold, Califórnia</p>
+                            <h3>Emily <span>&</span> Michael</h3>
+                        </div>
+                        <a href="#gallery" class="arrow-btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="portfolio-item">
+                    <img src="assets/images/portfolio5.jpg" alt="Sophia & Robert">
+                    <div class="portfolio-overlay">
+                        <div class="desc-box">
+                            <p>Parque Silver, EUA</p>
+                            <h3>Sophia <span>&</span> Robert</h3>
+                        </div>
+                        <a href="#gallery" class="arrow-btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="portfolio-item">
+                    <img src="assets/images/portfolio6.jpg" alt="Olivia & John">
+                    <div class="portfolio-overlay">
+                        <div class="desc-box">
+                            <p>Casa Púrpura, EUA</p>
+                            <h3>Olivia <span>&</span> John</h3>
+                        </div>
+                        <a href="#gallery" class="arrow-btn">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-bg-accent" style="background-image: url('assets/images/gallery2.jpg'); background-attachment: fixed; background-size: cover;">
+        <div class="hero-overlay" style="background: rgba(241, 232, 223, 0.9);"></div>
+        <div class="container" style="position: relative; z-index: 5;">
+            <div class="testimonials-carousel">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-item active">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h3>" Se conseguir ter a Eleanor como vossa organizadora de casamento, são um casal de muita sorte. Recomendamos vivamente! "</h3>
+                    <div class="info">
+                        <h6>Emily & Enrico <i>|</i> <span>Ver o Casamento</span></h6>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-item">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h3>" Planeamento perfeito do início ao fim. A equipa WE love events superou todas as nossas expectativas. Muito obrigado por tudo! "</h3>
+                    <div class="info">
+                        <h6>Cynthia & Carl <i>|</i> <span>Ver o Casamento</span></h6>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-item">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h3>" Um profissionalismo exemplar e uma atenção incrível ao detalhe. Tornaram o nosso casamento de destino num dia de sonho. "</h3>
+                    <div class="info">
+                        <h6>Lauren & Wayne <i>|</i> <span>Ver o Casamento</span></h6>
+                    </div>
+                </div>
+                
+                <!-- Carousel Dots -->
+                <div class="carousel-dots" id="testimonial-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Captured Moments Gallery -->
+    <section id="gallery" class="section-bg-light">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Imagens de Casamento</span>
+                <h2 class="section-title">Momentos <span>Capturados</span></h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item tall">
+                    <img src="assets/images/gallery1.jpg" alt="Casamento 1">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery2.jpg" alt="Casamento 2">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery3.jpg" alt="Casamento 3">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery4.jpg" alt="Casamento 4">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery5.jpg" alt="Casamento 5">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery6.jpg" alt="Casamento 6">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section-bg-accent">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Melhores Preços</span>
+                <h2 class="section-title">Planos de <span>Preços</span></h2>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Pre-Wedding Plan -->
+                <div class="pricing-card active">
+                    <div class="card-img">
+                        <img src="assets/images/pricing1.jpg" alt="Plano Pré-Casamento">
+                        <div class="price-tag">
+                            <span>$4.500</span>
+                            <small>Preço Base</small>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h4>Plano Pré-Casamento</h4>
+                        <p>Perfeito para casais que precisam de ajuda na conceção, seleção de fornecedores e coordenação inicial.</p>
+                        <ul class="features-list">
+                            <li><i class="fa-solid fa-check"></i> Organizador de casamentos dedicado</li>
+                            <li><i class="fa-solid fa-check"></i> Assessoria de fornecedores</li>
+                            <li><i class="fa-solid fa-xmark"></i> Estilista e Design de flores completo</li>
+                        </ul>
+                        <a href="#contact" class="button-1">Saber Mais</a>
+                    </div>
+                </div>
+                
+                <!-- Full Wedding Plan -->
+                <div class="pricing-card">
+                    <div class="card-img">
+                        <img src="assets/images/pricing2.jpg" alt="Plano Casamento Completo">
+                        <div class="price-tag">
+                            <span>$8.500</span>
+                            <small>Preço Base</small>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h4>Plano Casamento Completo</h4>
+                        <p>Uma experiência sem preocupações. Tratamos de absolutamente tudo, desde os convites até ao último brinde.</p>
+                        <ul class="features-list">
+                            <li><i class="fa-solid fa-check"></i> Organizador e coordenador no dia</li>
+                            <li><i class="fa-solid fa-check"></i> Acompanhamento em todas as reuniões</li>
+                            <li><i class="fa-solid fa-check"></i> Design floral e decoração completa</li>
+                        </ul>
+                        <a href="#contact" class="button-1">Saber Mais</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="call-us-box">
+                <span>Ligue-nos</span>
+                <p>Para informações detalhadas: <a href="tel:+12345678910">+1 234 567 8910</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Video Banner -->
+    <section class="video-cta-banner" style="background-image: url('assets/images/poster.jpg'); background-attachment: fixed;">
+        <div class="overlay"></div>
+        <div class="cta-content">
+            <div class="play-btn" id="open-video-modal">
+                <i class="fa-solid fa-play"></i>
+            </div>
+            <h2>Assista ao Vídeo do Nosso Casamento</h2>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faqs" class="section-bg-light">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Perguntas Frequentes (F.A.Qs)</span>
+                <h2 class="section-title">Dúvidas sobre <span>Casamentos</span></h2>
+            </div>
+            
+            <div class="faq-section">
+                <div class="faq-col">
+                    <div class="accordion-container">
+                        <!-- FAQ 1 -->
+                        <div class="accordion-item active">
+                            <div class="accordion-header">
+                                Como planeio um casamento em apenas um mês?
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="accordion-body">
+                                    Sim, é possível! Focamo-nos nos três aspetos cruciais de imediato: o registo legal/quinta, a lista de convidados rápida e a seleção de um fornecedor de catering de confiança. Tratamos de encurtar o tempo de planeamento ao máximo.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ 2 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                Precisamos realmente de um organizador de casamentos?
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="accordion-body">
+                                    Um organizador de casamentos não só poupa o vosso tempo e elimina o stress, como também vos ajuda a gerir o orçamento de forma inteligente, evitando custos desnecessários graças à nossa rede de fornecedores parceiros.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ 3 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                Como planeiam um casamento de destino?
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="accordion-body">
+                                    Tratamos de toda a logística necessária: coordenação com fornecedores locais, ajuda nas viagens e alojamento dos convidados, e consultoria sobre a documentação legal necessária no país ou local de destino.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-image-wrapper">
+                    <img src="assets/images/faqs.jpg" alt="Mesa de Casamento Elegante">
+                </div>
+                
+                <div class="faq-col">
+                    <div class="accordion-container">
+                        <!-- FAQ 4 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                As crianças podem comparecer no nosso casamento?
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="accordion-body">
+                                    A decisão de incluir crianças é inteiramente vossa. Caso optem por incluí-las, podemos planear zonas de animação infantil e babysitting para que os pais desfrutem da festa à vontade.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ 5 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                Os vossos organizadores têm seguro?
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="accordion-body">
+                                    Sim, todos os nossos serviços de assessoria e coordenação de casamentos contam com seguros de responsabilidade civil para vossa total tranquilidade e segurança.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- FAQ 6 -->
+                        <div class="accordion-item">
+                            <div class="accordion-header">
+                                Organizam casamentos em tendas ou ar livre?
+                                <i class="fa-solid fa-chevron-down"></i>
+                            </div>
+                            <div class="accordion-content">
+                                <div class="accordion-body">
+                                    Sim! Somos especialistas na coordenação de casamentos em espaços ao ar livre, praias, quintas e montagem completa de tendas elegantes com toda a infraestrutura de apoio.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="call-us-box" style="margin-top: 50px; border: none;">
+                <span>Dúvidas adicionais</span>
+                <p>Pode enviar as suas perguntas diretamente para o email: <a href="mailto:info@weloveevents.com">info@weloveevents.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section-bg-accent">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">O Nosso Blog</span>
+                <h2 class="section-title">Últimas <span>Notícias</span></h2>
+            </div>
+            
+            <div class="blog-grid">
+                <!-- Blog 1 -->
+                <div class="blog-card">
+                    <div class="card-img">
+                        <img src="assets/images/blog1.jpg" alt="Designer Floral">
+                        <div class="card-date">05 Junho, 2025</div>
+                    </div>
+                    <div class="card-content">
+                        <h4><a href="#blog">Como Escolher o Designer Floral do Casamento</a></h4>
+                        <p>A decoração floral dita o tom e ambiente da festa. Descubra os pontos chave para selecionar um profissional alinhado com o seu estilo.</p>
+                    </div>
+                </div>
+                
+                <!-- Blog 2 -->
+                <div class="blog-card">
+                    <div class="card-img">
+                        <img src="assets/images/blog2.jpg" alt="Porquê contratar planner">
+                        <div class="card-date">05 Junho, 2025</div>
+                    </div>
+                    <div class="card-content">
+                        <h4><a href="#blog">Porquê Contratar um Organizador de Casamentos?</a></h4>
+                        <p>Planear um evento com centenas de convidados exige imenso tempo. Veja como a ajuda profissional poupa tempo e evita stress.</p>
+                    </div>
+                </div>
+                
+                <!-- Blog 3 -->
+                <div class="blog-card">
+                    <div class="card-img">
+                        <img src="assets/images/blog3.jpg" alt="Penteados Casamento">
+                        <div class="card-date">05 Junho, 2025</div>
+                    </div>
+                    <div class="card-content">
+                        <h4><a href="#blog">7 Penteados de Casamento Incríveis e Intemporais</a></h4>
+                        <p>Desde o clássico apanhado de trança até cabelos soltos ondulados. Explore os estilos que mais combinam com diferentes tipos de vestidos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider Icon -->
+    <div class="section-divider">
+        <img src="assets/images/icon.png" alt="Dividor Elegante">
+    </div>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section section-bg-light" id="contact">
+        <div class="container">
+            <div class="newsletter-content">
+                <span class="section-subtitle">Subscrever</span>
+                <h2 class="section-title" style="margin-bottom: 20px;">Receba Ofertas <span>de Casamento</span></h2>
+                <p>Subscreva a nossa newsletter para receber inspiração, conselhos exclusivos de organização e ofertas na sua caixa de entrada.</p>
+                
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Obrigado por subscrever! Entraremos em contacto brevemente.'); this.reset();">
+                    <input type="email" placeholder="O seu endereço de e-mail" required>
+                    <button type="submit">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+                
+                <div class="newsletter-privacy">
+                    Estamos comprometidos em proteger a sua <a href="#privacy">política de privacidade.</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Gallery Section -->
+    <section style="padding: 0; position: relative;">
+        <div class="insta-grid">
+            <div class="insta-item">
+                <img src="assets/images/insta1.jpg" alt="Instagram 1">
+                <div class="insta-overlay">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="assets/images/insta2.jpg" alt="Instagram 2">
+                <div class="insta-overlay">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="assets/images/insta3.jpg" alt="Instagram 3">
+                <div class="insta-overlay">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="assets/images/insta4.jpg" alt="Instagram 4">
+                <div class="insta-overlay">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="assets/images/insta5.jpg" alt="Instagram 5">
+                <div class="insta-overlay">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+            <div class="insta-item">
+                <img src="assets/images/insta6.jpg" alt="Instagram 6">
+                <div class="insta-overlay">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <a href="https://instagram.com" target="_blank" class="insta-follow-btn">
+            <i class="fa-brands fa-instagram"></i> / weloveevents
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>©2026 WE love events. Todos os direitos reservados.</p>
+            
+            <ul class="footer-links">
+                <li><a href="#body">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+
+            <div class="social-icons">
+                <a href="#facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="#instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal Popup -->
+    <div class="video-modal" id="video-modal">
+        <div class="modal-close" id="close-video-modal">&times;</div>
+        <div class="video-container">
+            <iframe id="video-iframe" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Menu Overlay (Backdrop) -->
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <!-- Off-Canvas Menu Panel -->
+    <div class="offcanvas-menu" id="offcanvas-menu">
+        <div class="offcanvas-close-btn" id="menu-close-btn" aria-label="Fechar Menu">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        
+        <div class="offcanvas-content">
+            <a href="#body" class="offcanvas-logo" id="offcanvas-logo-link">
+                <img src="assets/images/logo_we_circle.png" alt="WE Logo">
+            </a>
+            
+            <ul class="offcanvas-nav">
+                <!-- Accordion Item 1: Casamentos -->
+                <li class="accordion-item-nav">
+                    <div class="accordion-header-nav">
+                        <span>Casamentos</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <ul class="submenu-nav">
+                        <li><a href="#services">DJ para Casamentos</a></li>
+                        <li><a href="#services">Iluminação</a></li>
+                        <li><a href="#services">Cerimónia</a></li>
+                    </ul>
+                </li>
+                
+                <!-- Accordion Item 2: Eventos -->
+                <li class="accordion-item-nav">
+                    <div class="accordion-header-nav">
+                        <span>Eventos</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <ul class="submenu-nav">
+                        <li><a href="#services">Empresas</a></li>
+                        <li><a href="#services">Festas Privadas</a></li>
+                        <li><a href="#services">Batizados</a></li>
+                    </ul>
+                </li>
+                
+                <!-- Accordion Item 3: Portfólio -->
+                <li class="accordion-item-nav">
+                    <div class="accordion-header-nav">
+                        <span>Portfólio</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <ul class="submenu-nav">
+                        <li><a href="#portfolio">Fotos</a></li>
+                        <li><a href="#portfolio">Vídeos</a></li>
+                    </ul>
+                </li>
+                
+                <!-- Direct Link: Sobre -->
+                <li>
+                    <a href="#about" class="direct-link-nav">Sobre</a>
+                </li>
+                
+                <!-- Direct Link: Contactos -->
+                <li>
+                    <a href="#contact" class="direct-link-nav">Contactos</a>
+                </li>
+            </ul>
+            
+            <div class="offcanvas-footer">
+                <div class="social-icons">
+                    <a href="#facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <p>info@weloveevents.com<br>+1 234 567 8910</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="index.js"></script>
+</body>
+</html>
